@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 52" width="1200" height="52" role="img" aria-label="06 UPLINK">
+<style>
+  .t { font-family: 'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+  .dash { animation: mv 1.4s linear infinite; }
+  @keyframes mv { to { stroke-dashoffset: -28; } }
+</style>
+<rect x="0" y="4" width="1200" height="44" rx="6" fill="#141321"/>
+<polygon points="0,4 96,4 80,48 0,48" fill="#fdee00"/>
+<rect x="0" y="4" width="8" height="44" rx="3" fill="#fdee00"/>
+<text class="t" x="40" y="34" text-anchor="middle" font-size="22" font-weight="800" fill="#0b0a14">06</text>
+<text class="t" x="118" y="34" font-size="22" font-weight="800" fill="#03d8f3" textLength="114" lengthAdjust="spacing">UPLINK</text>
+<line x1="258" y1="26" x2="1056.0" y2="26" stroke="#ff0055" stroke-width="1.5" opacity="0.55"/>
+<line class="dash" x1="258" y1="26" x2="1056.0" y2="26" stroke="#03d8f3" stroke-width="2.5" stroke-dasharray="6 22" opacity="0.9"/>
+<rect x="1052.0" y="21" width="4" height="10" fill="#ff0055"/>
+<text class="t" x="1170" y="31" text-anchor="end" font-size="13.5" fill="#7d7aa3" textLength="92.0" lengthAdjust="spacing">// WRITING</text>
+</svg>
